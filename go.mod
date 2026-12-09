@@ -1,8 +1,6 @@
 module github.com/ecosyste-ms/archives
 
-go 1.26.0
-
-toolchain go1.27.3
+go 1.27.5
 
 require (
 	github.com/git-pkgs/archives v0.12.0
