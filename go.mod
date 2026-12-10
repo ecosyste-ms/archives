@@ -3,7 +3,7 @@ module github.com/ecosyste-ms/archives
 go 1.27.5
 
 require (
-	github.com/git-pkgs/archives v0.12.0
+	github.com/git-pkgs/archives v0.13.0
 	github.com/git-pkgs/changelog v0.3.0
 	github.com/git-pkgs/markup v0.1.3
 	github.com/git-pkgs/skills v0.2.2
