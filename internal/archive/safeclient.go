@@ -11,7 +11,7 @@ import (
 )
 
 const (
-	dialTimeout           = 30 * time.Second
+	dialTimeout           = 5 * time.Second
 	keepAliveInterval     = 30 * time.Second
 	maxRedirects          = 10
 	requestTimeout        = 60 * time.Second
